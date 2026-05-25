@@ -1,0 +1,12 @@
+# AI Agent 项目依赖
+
+# 核心依赖
+requests>=2.31.0        # HTTP 请求库，用于调用 API
+gradio>=4.0.0          # Web 界面框架
+
+# 可选依赖
+wikipedia>=1.4.0       # 维基百科 API（可选，已在代码中使用原生 API）
+
+# 开发依赖
+pytest>=7.4.0          # 测试框架
+pytest-cov>=4.1.0      # 测试覆盖率
